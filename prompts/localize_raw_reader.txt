@@ -1,0 +1,8 @@
+The images are an overview and crops from ONE original image. The crops are not separate scenes. Crop order does not indicate left/right or near/far relationships in the original image.
+
+{view_descriptions}
+
+Question: {question}
+{choices}
+
+Use the overview for scene relationships and the crops for local detail. Output exactly one letter: A, B, C, or D. No explanation.

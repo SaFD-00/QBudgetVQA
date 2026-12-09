@@ -1,0 +1,27 @@
+experiment:
+  name: fixed_crop_2k
+  seed: 42
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  dtype: bfloat16
+  attention: sdpa
+policy:
+  name: fixed_crop
+  scout_tokens: 512
+  reader_global_tokens: 256
+  reader_local_tokens: 1152
+  padding: 0.15
+  min_short_side_fraction: 0.05
+  bbox_bounds_tolerance: 50
+  near_duplicate_iou: 0.9
+  early_stop: false
+  early_stop_thresholds:
+    min_probability: 0.8
+    min_margin: 0.25
+budget:
+  limit: 2048
+  instance_limit: 2048
+inference:
+  scout_max_new_tokens: 128
+  reader_max_new_tokens: 1

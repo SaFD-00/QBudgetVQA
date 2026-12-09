@@ -1,0 +1,16 @@
+# Python 3.12; CUDA 13.0 wheels for the measured RTX 5090 runtime.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.13.0
+torchvision==0.28.0
+transformers==4.57.1
+accelerate==1.11.0
+psutil==7.1.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+Pillow==12.3.0
+numpy==2.5.4
+pyarrow==21.0.0
+PyYAML==6.0.3
+pytest==8.4.2
+reportlab==4.4.9

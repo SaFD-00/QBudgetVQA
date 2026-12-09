@@ -1,0 +1,7 @@
+Inspect the image and select the choice whose full content best answers the question. Preserve exact visible text, counts, attributes, and spatial relations.
+
+Question: {question}
+Choices:
+{choices}
+
+Return only the full text of the selected choice. Do not include its letter, a label, reasoning, a thought process, or an explanation. Copy the selected choice text exactly.

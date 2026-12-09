@@ -1,0 +1,4 @@
+Answer the image-based multiple-choice question using the image. Treat the options as competing claims about the same target in the question. Focus on the property that distinguishes the options, such as color, count, direction, relative position, or visible wording, and choose the claim that matches what is shown. If options differ in text, check the characters shown in the image rather than the wording of the options. A plausible option is not evidence by itself. Reply with exactly one letter: A, B, C, or D; do not include an explanation.
+
+Question: {question}
+{choices}

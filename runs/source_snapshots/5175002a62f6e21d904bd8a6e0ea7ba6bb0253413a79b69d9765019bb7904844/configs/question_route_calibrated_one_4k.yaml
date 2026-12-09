@@ -1,0 +1,48 @@
+experiment:
+  name: question_route_calibrated_one_4k
+  seed: 42
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  dtype: bfloat16
+  attention: sdpa
+policy:
+  name: question_routed
+  question_pattern: \b(position|relative|relation|left|right|front|behind|between|closer|further|farther|nearest)\b
+  matched:
+    policy:
+      name: global
+      scout_tokens: 0
+      reader_global_tokens: 4096
+      reader_local_tokens: 0
+      padding: 0.15
+      early_stop: false
+      early_stop_thresholds:
+        min_probability: 0.8
+        min_margin: 0.25
+      prior_calibration_alpha: 1.0
+      prompt_template: improve_global_contrast.txt
+    budget:
+      limit: 4096
+      instance_limit: 4096
+    inference:
+      scout_max_new_tokens: 128
+      reader_max_new_tokens: 1
+  default:
+    policy:
+      name: global_evidence
+      reader_global_tokens: 4096
+      evidence_mode: joint_clean_reader
+      prompt_template: evidence_joint.txt
+      malformed_action: text_reader
+      reader_prompt_template: evidence_clean_reader.txt
+      prior_calibration_alpha: 1.0
+    budget:
+      limit: 4096
+      instance_limit: 4096
+    inference:
+      evidence_max_new_tokens: 160
+      reader_max_new_tokens: 1
+budget:
+  limit: 4096
+  instance_limit: 4096

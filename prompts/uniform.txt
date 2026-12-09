@@ -1,0 +1,8 @@
+The images below are the overview and four non-overlapping tiles from ONE original image. The tiles follow reading order: top-left, top-right, bottom-left, bottom-right. They are not separate scenes.
+
+{view_descriptions}
+
+Question: {question}
+{choices}
+
+Use the overview for scene context and the tiles for details. Output exactly one letter: A, B, C, or D. No explanation.

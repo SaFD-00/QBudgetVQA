@@ -1,0 +1,26 @@
+experiment:
+  name: calibrated_global_one_2k
+  seed: 42
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  dtype: bfloat16
+  attention: sdpa
+policy:
+  name: global
+  scout_tokens: 0
+  reader_global_tokens: 2048
+  reader_local_tokens: 0
+  padding: 0.15
+  early_stop: false
+  early_stop_thresholds:
+    min_probability: 0.8
+    min_margin: 0.25
+  prior_calibration_alpha: 1.0
+  prompt_template: global.txt
+budget:
+  limit: 2048
+  instance_limit: 2048
+inference:
+  scout_max_new_tokens: 128
+  reader_max_new_tokens: 1

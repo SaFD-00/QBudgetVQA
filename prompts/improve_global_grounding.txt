@@ -1,0 +1,4 @@
+Answer the image-based multiple-choice question from visible evidence. Anchor your choice to the exact object, attribute, action, or relation asked about. For a text question, use characters actually visible in the image, not wording from an answer choice. Choices are candidate answers, not evidence that a detail appears. Reply with exactly one letter: A, B, C, or D; do not include an explanation.
+
+Question: {question}
+{choices}

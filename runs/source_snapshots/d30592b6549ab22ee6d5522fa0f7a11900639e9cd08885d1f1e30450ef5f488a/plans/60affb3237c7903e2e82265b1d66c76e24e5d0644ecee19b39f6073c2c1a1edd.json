@@ -1,0 +1,30 @@
+{
+  "source_sha256": "d30592b6549ab22ee6d5522fa0f7a11900639e9cd08885d1f1e30450ef5f488a",
+  "configurations": [
+    {
+      "path": "configs/question_route_clean_fine96_2k.yaml",
+      "sha256": "5fb8bba7929ff9ab15cf5a00e2a1500cfddfb0ec648e78b5362a953ab8e789bb"
+    },
+    {
+      "path": "configs/question_route_clean_fine160_2k.yaml",
+      "sha256": "310c756d99d576f04e37180c9127c1639c6cd1cc86d3fea8b906774994506712"
+    },
+    {
+      "path": "configs/question_route_clean_balanced96_2k.yaml",
+      "sha256": "b0aba08d838b7487254c74d7cbd0afefbecee899b1aeac36dfb0692035e17205"
+    },
+    {
+      "path": "configs/question_route_clean_balanced160_2k.yaml",
+      "sha256": "7129beb8f3b3f855838e2163a83f8cb3d2578261877e2ca8b565c40d7c78d323"
+    },
+    {
+      "path": "configs/question_route_clean_strong96_2k.yaml",
+      "sha256": "beb1150b06a1dbef0589088a6e792f2d5ff88c5b3a1afb9c982b4dfe29ab1c4d"
+    },
+    {
+      "path": "configs/question_route_clean_strong160_2k.yaml",
+      "sha256": "b3c57819be2fd61f73d42a596ed40f6635f792404e26eba1890b837b93439d78"
+    }
+  ],
+  "created_at_utc": "2026-10-14T20:37:45.848182+00:00"
+}

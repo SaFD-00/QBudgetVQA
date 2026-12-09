@@ -1,0 +1,21 @@
+experiment:
+  name: evidence_clean96_2k
+  seed: 42
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  dtype: bfloat16
+  attention: sdpa
+policy:
+  name: global_evidence
+  reader_global_tokens: 2048
+  evidence_mode: joint_clean_reader
+  prompt_template: evidence_joint.txt
+  malformed_action: text_reader
+  reader_prompt_template: evidence_clean_reader.txt
+budget:
+  limit: 2048
+  instance_limit: 2048
+inference:
+  evidence_max_new_tokens: 96
+  reader_max_new_tokens: 1

@@ -1,0 +1,54 @@
+{
+  "source_sha256": "5175002a62f6e21d904bd8a6e0ea7ba6bb0253413a79b69d9765019bb7904844",
+  "configurations": [
+    {
+      "path": "configs/calibrated_global_half_2k.yaml",
+      "sha256": "652644249b37e48c04bc8fdf900494f22b8c22de978fa1be919d4e7835e9c828"
+    },
+    {
+      "path": "configs/calibrated_global_half_4k.yaml",
+      "sha256": "57cbb4b626e279dd2d9a7f3350ab8719e44aeedbcb0a78b9d86b107a1020252b"
+    },
+    {
+      "path": "configs/calibrated_global_one_2k.yaml",
+      "sha256": "2de93e9fc702be50a92bf08b1751b782cc4d11beeaf562680ec92d1978b55617"
+    },
+    {
+      "path": "configs/calibrated_global_one_4k.yaml",
+      "sha256": "155c69c0e6c3e6d6aa8492a6ebbd1a70e7b0b6e154a3316be5595e0a10a2f3f5"
+    },
+    {
+      "path": "configs/calibrated_clean_half_2k.yaml",
+      "sha256": "0bf10036e9027fda2276285bd8db99f96037fd142825a0b39fce0f2bfa375c48"
+    },
+    {
+      "path": "configs/calibrated_clean_half_4k.yaml",
+      "sha256": "0cde6c85afb61b41e9e0a3d6f920e62e1e5792a8a0de30b9cbee14f8dac5ab5f"
+    },
+    {
+      "path": "configs/calibrated_clean_one_2k.yaml",
+      "sha256": "81cc04f7f5951f03bd2d865952d03fefc3b5cdd9f98ee6c88ae44666f4d6db9d"
+    },
+    {
+      "path": "configs/calibrated_clean_one_4k.yaml",
+      "sha256": "48982ee49a9459ec8a57b5052a7a4a7a09c78538a60f96509b663e1843a04632"
+    },
+    {
+      "path": "configs/official_global_2k.yaml",
+      "sha256": "54e8ac9b317b88a83727b6016f86158215650bcef36a07ec48a39f17a93a2e84"
+    },
+    {
+      "path": "configs/official_global_4k.yaml",
+      "sha256": "16770203aa73ef3598ab3b407c32ca28a09c772d257dd0eefa408bc361f4a2b4"
+    },
+    {
+      "path": "configs/question_route_calibrated_half_4k.yaml",
+      "sha256": "9353831631d01dcdeaa1ce151941035640b58dc1342deb753af5a55e5676ea20"
+    },
+    {
+      "path": "configs/question_route_calibrated_one_4k.yaml",
+      "sha256": "c0ec759f52932deaa04f9f04b371843fe53d92a0bb0c24794ba101851c9c7307"
+    }
+  ],
+  "created_at_utc": "2026-10-14T18:29:33.083158+00:00"
+}

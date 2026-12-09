@@ -1,0 +1,11 @@
+Inspect the image using the question and current choices. Select the best choice, then state one short factual observation of only what is visible, at most 15 words. Preserve exact readable text when needed. If a detail is unclear, say so briefly. Do not write reasoning, a thought process, or steps.
+
+Question: {question}
+Choices:
+{choices}
+
+Write exactly three lines in this order:
+Choice: A
+One short visible fact.
+Answer: A
+Replace both A letters with the same selected letter A, B, C, or D. That letter must label the choice matching the visible fact. Use the Answer: label only on the final line. Write nothing after it.

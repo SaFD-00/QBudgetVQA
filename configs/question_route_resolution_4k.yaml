@@ -1,0 +1,43 @@
+experiment:
+  name: question_route_resolution_4k
+  seed: 42
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  dtype: bfloat16
+  attention: sdpa
+policy:
+  name: question_routed
+  question_pattern: '\b(text|written|printed|read|number|license|plate|sign|word|letter|phone|digit|label|brand)\b'
+  matched:
+    policy:
+      name: global_evidence
+      reader_global_tokens: 6144
+      evidence_mode: joint
+      prompt_template: evidence_joint.txt
+      malformed_action: text_reader
+      reader_prompt_template: evidence_reader.txt
+    budget:
+      limit: 6144
+      instance_limit: 6144
+    inference:
+      evidence_max_new_tokens: 160
+      reader_max_new_tokens: 1
+  default:
+    policy:
+      name: global_evidence
+      reader_global_tokens: 3072
+      evidence_mode: joint
+      prompt_template: evidence_joint.txt
+      malformed_action: text_reader
+      reader_prompt_template: evidence_reader.txt
+    budget:
+      limit: 3072
+      instance_limit: 3072
+    inference:
+      evidence_max_new_tokens: 160
+      reader_max_new_tokens: 1
+budget:
+  limit: 4096
+  instance_limit: 6144
+

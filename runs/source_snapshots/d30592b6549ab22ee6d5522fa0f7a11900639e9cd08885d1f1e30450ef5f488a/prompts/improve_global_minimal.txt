@@ -1,0 +1,6 @@
+Answer the image-based multiple-choice question using the image.
+
+Question: {question}
+{choices}
+
+Reply with exactly one letter: A, B, C, or D.

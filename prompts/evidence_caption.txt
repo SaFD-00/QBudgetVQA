@@ -1,0 +1,7 @@
+Inspect the image for the objects, attributes, spatial relations, counts, and readable text needed by the question. Write at most three short factual observation sentences describing only visible evidence. Preserve exact text and distinguish the relevant objects. If a detail is unclear, state that briefly. Do not select a choice. Do not write reasoning, a thought process, or a step-by-step explanation.
+
+Question: {question}
+Choices:
+{choices}
+
+Visible observations:

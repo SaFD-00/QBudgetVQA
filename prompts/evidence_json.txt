@@ -1,0 +1,10 @@
+Inspect the image and identify one brief visible fact that is directly relevant to answering the question. Then select the best choice.
+
+Question: {question}
+Choices:
+{choices}
+
+Return exactly one JSON object with exactly these two keys:
+{{"observation":"one factual sentence of at most 25 words","answer":"A"}}
+
+The observation must state only visible information and must be one sentence of at most 25 words. Do not include reasoning, a thought process, or steps. The answer must be exactly one of A, B, C, or D. Return no Markdown, code fence, or text outside the JSON object.

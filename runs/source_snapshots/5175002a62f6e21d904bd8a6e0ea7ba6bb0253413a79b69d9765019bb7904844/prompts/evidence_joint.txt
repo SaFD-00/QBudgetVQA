@@ -1,0 +1,9 @@
+Inspect the image for the objects, attributes, spatial relations, counts, and readable text needed by the question. Write a short factual observation of only what is visible. Preserve exact text and distinguish the relevant objects. If a detail is unclear, state that briefly. Do not write reasoning, a thought process, or a step-by-step explanation.
+
+Question: {question}
+Choices:
+{choices}
+
+Write at most three short observation sentences, then select the best choice. End with exactly one separate line in this format:
+Answer: A
+Replace A with the selected letter A, B, C, or D.

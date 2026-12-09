@@ -1,0 +1,9 @@
+Inspect the image using the question and current choices. Write one short factual observation of only what is visible, at most 20 words. Preserve exact readable text when needed. If a detail is unclear, say so briefly. Do not write reasoning, a thought process, or steps.
+
+Question: {question}
+Choices:
+{choices}
+
+Write the observation as plain text, then exactly one separate final line in this format:
+Answer: A
+Replace A with A, B, C, or D. The final letter must label the choice matching the visible fact. Write nothing after the final answer line.

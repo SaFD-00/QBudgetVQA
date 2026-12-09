@@ -1,0 +1,16 @@
+Inspect this overview of the original image.
+Question: {question}
+{choices}
+
+Return exactly two lines. Do not use Markdown or code fences.
+Line 1: one provisional choice, A, B, C, or D.
+Line 2: one compact JSON object with exactly three keys: "task", "evidence", "boxes".
+The value of "task" must be exactly one of "text", "attribute", "relation", "count", "other".
+The value of "evidence" must be exactly one of "sufficient", "insufficient", "unknown".
+The value of "boxes" must be a list of zero, one, or two [x1,y1,x2,y2] lists.
+Example of the output format (fill in your own values and relevant boxes):
+A
+{{"task":"attribute","evidence":"insufficient","boxes":[[100,200,300,400]]}}
+The example coordinates are only a format illustration. Locate the actual target in this image.
+
+Coordinates are normalized to 0-1000 over the ORIGINAL image, with the origin at the top-left. Boxes should include enough context to identify the target. For a relation, include both relevant targets. For global counting or when localization is unreliable, use an empty list. Mark evidence insufficient or unknown when fine detail is not readable. No explanations or reasoning steps.

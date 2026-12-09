@@ -1,0 +1,6 @@
+You answer multiple-choice questions about an image. Use visual evidence. Do not assume a detail is visible because it appears in an option. Do not provide step-by-step reasoning.
+
+Question: {question}
+{choices}
+
+Output exactly one letter: A, B, C, or D. No explanation.

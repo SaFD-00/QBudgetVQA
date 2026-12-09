@@ -1,0 +1,11 @@
+Match the visible factual observations to the current choices. Select the option whose full content agrees with the observations. Ignore any previous choice letter or selection. The observations may be incomplete or contain errors; do not invent additional visual facts. If no factual observations remain, choose the best available option using only the information supplied. Return exactly one letter: A, B, C, or D.
+
+Question: {question}
+
+Visual observations:
+{evidence}
+
+Current choices:
+{choices}
+
+Answer:

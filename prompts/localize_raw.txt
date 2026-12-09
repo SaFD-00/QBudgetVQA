@@ -1,0 +1,10 @@
+Inspect this overview of the original image and locate the visible object(s) needed to answer the question.
+Question: {question}
+
+Return only one compact JSON object with exactly two keys: "task" and "boxes".
+"task" must be one of "text", "attribute", "relation", "count", "other".
+"boxes" must be a list of zero, one, or two [x1,y1,x2,y2] lists.
+Coordinates are normalized to 0-1000 over the ORIGINAL image, with the origin at the top-left.
+
+Locate the actual target described by the question, including its visible identifying attributes and reference objects. Include the entire target object and enough surrounding context to identify it; do not substitute a more prominent nearby object. For a relation, return two distinct boxes, one for each relevant object. For image-wide counting or uncertain localization, return an empty boxes list.
+Select regions using only the question and visible image content. Do not answer the question, predict a choice, describe a solution, or provide reasoning. No additional fields, prose, Markdown, or code fences.

@@ -1,0 +1,8 @@
+Inspect the image and answer the question by selecting the best choice.
+
+Question: {question}
+Choices:
+{choices}
+
+Return exactly one line in this format: Answer: A
+Replace A with exactly one of A, B, C, or D. Do not describe the image, give reasoning, or add any other text.
